@@ -19783,7 +19783,7 @@
         "category": "경영과학",
         "question": "A기업은 단순지수평활법(simple exponential smoothing)을 이용하여 수요를 예측하고 있다. 다음 표는 1월과 2월의 수요 예측치와 실제 수요를 나타낸 것이다. 3월의 수요 예측치와 가장 가까운 것은?",
         "box_content": null,
-        "table_content": "월 | 1 | 2 | 3 | 수요 예측치 | 35 | 33.5 | ? | 실제 수요 | 30 | 40 | -",
+        "table_content": "<table class='w-full border-collapse border border-slate-300 text-center text-xs'><thead class='bg-slate-50'><tr><th class='border border-slate-300 p-2 font-semibold text-slate-600'>구분</th><th class='border border-slate-300 p-2 font-semibold text-slate-600'>1</th><th class='border border-slate-300 p-2 font-semibold text-slate-600'>2</th><th class='border border-slate-300 p-2 font-semibold text-slate-600'>3</th></tr></thead><tbody><tr><td class='border border-slate-300 p-2 bg-slate-50 font-semibold text-slate-600'>수요 예측치</td><td class='border border-slate-300 p-2 text-slate-700'>35</td><td class='border border-slate-300 p-2 text-slate-700'>33.5</td><td class='border border-slate-300 p-2 text-slate-700'>?</td></tr><tr><td class='border border-slate-300 p-2 bg-slate-50 font-semibold text-slate-600'>실제 수요</td><td class='border border-slate-300 p-2 text-slate-700'>30</td><td class='border border-slate-300 p-2 text-slate-700'>40</td><td class='border border-slate-300 p-2 text-slate-700'>-</td></tr></tbody></table>",
         "image_url": null,
         "has_image": false,
         "options": {
