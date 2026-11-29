@@ -35512,7 +35512,7 @@
     "category": "전산회계1급",
     "question": "다음의 계정별원장을 분석하여 9월 1일 단기매매증권처분가액을 계산하면 얼마인가?",
     "box_content": null,
-    "table_content": "| 단기매매증권 (차변) | 단기매매증권 (대변) | 단기매매증권처분이익 (차변) | 단기매매증권처분이익 (대변) |\n|---|---|---|---|\n| 8/1 현금 500,000원 | 9/1 현금 500,000원 | | 9/1 현금 100,000원 |",
+    "table_content": "<div class='space-y-3'><table class='w-full border-collapse border border-slate-300 text-center text-xs'><thead class='bg-slate-50'><tr><th colspan='2' class='border border-slate-300 p-2 font-semibold text-slate-600'>단기매매증권</th></tr></thead><tbody><tr><td class='border border-slate-300 p-2 text-slate-700'>8/1 현금 500,000원</td><td class='border border-slate-300 p-2 text-slate-700'>9/1 현금 500,000원</td></tr></tbody></table><table class='w-1/2 border-collapse border border-slate-300 text-center text-xs'><thead class='bg-slate-50'><tr><th colspan='2' class='border border-slate-300 p-2 font-semibold text-slate-600'>단기매매증권처분이익</th></tr></thead><tbody><tr><td class='border border-slate-300 p-2 text-slate-700'></td><td class='border border-slate-300 p-2 text-slate-700'>9/1 현금 100,000원</td></tr></tbody></table></div>",
     "image_url": null,
     "has_image": false,
     "options": {
@@ -35529,7 +35529,7 @@
     "category": "전산회계1급",
     "question": "아래의 분개를 각 계정별원장에 전기한 것으로 가장 적절한 것은?",
     "box_content": "12월 1일   (차) 급여 2,000,000원   (대) 미지급금 1,950,000원, 예수금 50,000원",
-    "table_content": null,
+    "table_content": "<div class='space-y-3'><table class='w-full border-collapse border border-slate-300 text-center text-xs'><thead class='bg-slate-50'><tr><th colspan='2' class='border border-slate-300 p-2 font-semibold text-slate-600'>1. 예수금</th></tr></thead><tbody><tr><td class='border border-slate-300 p-2 text-slate-700'>12/1 급여 50,000원</td><td class='border border-slate-300 p-2 text-slate-700'></td></tr></tbody></table><table class='w-full border-collapse border border-slate-300 text-center text-xs'><thead class='bg-slate-50'><tr><th colspan='2' class='border border-slate-300 p-2 font-semibold text-slate-600'>2. 미지급금</th></tr></thead><tbody><tr><td class='border border-slate-300 p-2 text-slate-700'></td><td class='border border-slate-300 p-2 text-slate-700'>12/1 예수금 50,000원</td></tr></tbody></table><table class='w-full border-collapse border border-slate-300 text-center text-xs'><thead class='bg-slate-50'><tr><th colspan='2' class='border border-slate-300 p-2 font-semibold text-slate-600'>3. 미지급금</th></tr></thead><tbody><tr><td class='border border-slate-300 p-2 text-slate-700'>12/1 급여 2,000,000원</td><td class='border border-slate-300 p-2 text-slate-700'></td></tr></tbody></table><table class='w-full border-collapse border border-slate-300 text-center text-xs'><thead class='bg-slate-50'><tr><th colspan='2' class='border border-slate-300 p-2 font-semibold text-slate-600'>4. 미지급금</th></tr></thead><tbody><tr><td class='border border-slate-300 p-2 text-slate-700'></td><td class='border border-slate-300 p-2 text-slate-700'>12/1 급여 1,950,000원</td></tr></tbody></table></div>",
     "image_url": null,
     "has_image": false,
     "options": {
