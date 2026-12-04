@@ -37671,14 +37671,14 @@
     "category": "전산회계1급",
     "question": "다음은 부가가치세법상 영세율과 면세를 비교한 내용이다. 틀린 것은?",
     "box_content": null,
-    "table_content": "| 번호 | 영세율 | 면세 |\n|---|---|---|\n| ① | 소비지국 과세원칙 실현 | 부가가치세의 역진성 완화 |\n| ② | 일정한 거래에 0% 세율을 적용 | 일정한 거래에 대한 부가가치세 납세의무 면제 |\n| ③ | 부가가치세 매입세액 공제 및 환급 가능 | 부가가치세 매입세액 불공제 및 환급 불가 |\n| ④ | 재화의 수출이 대표적이다. | 면세 포기는 불가능하다. |",
+    "table_content": "<table class='w-full border-collapse border border-slate-300 text-center text-xs'><thead class='bg-slate-50'><tr><th class='border border-slate-300 p-2 font-semibold text-slate-600'></th><th class='border border-slate-300 p-2 font-semibold text-slate-600'>영세율</th><th class='border border-slate-300 p-2 font-semibold text-slate-600'>면 세</th></tr></thead><tbody><tr><td class='border border-slate-300 p-2 bg-slate-50 font-semibold text-slate-600'>①</td><td class='border border-slate-300 p-2 text-slate-700'>소비지국 과세원칙 실현</td><td class='border border-slate-300 p-2 text-slate-700'>부가가치세의 역진성 완화</td></tr><tr><td class='border border-slate-300 p-2 bg-slate-50 font-semibold text-slate-600'>②</td><td class='border border-slate-300 p-2 text-slate-700'>일정한 거래에 0% 세율을 적용</td><td class='border border-slate-300 p-2 text-slate-700'>일정한 거래에 대한 부가가치세 납세의무 면제</td></tr><tr><td class='border border-slate-300 p-2 bg-slate-50 font-semibold text-slate-600'>③</td><td class='border border-slate-300 p-2 text-slate-700'>부가가치세 매입세액 공제 및 환급 가능</td><td class='border border-slate-300 p-2 text-slate-700'>부가가치세 매입세액 불공제 및 환급 불가</td></tr><tr><td class='border border-slate-300 p-2 bg-slate-50 font-semibold text-slate-600'>④</td><td class='border border-slate-300 p-2 text-slate-700'>재화의 수출이 대표적이다.</td><td class='border border-slate-300 p-2 text-slate-700'>면세 포기는 불가능하다.</td></tr></tbody></table>",
     "image_url": null,
     "has_image": false,
     "options": {
-      "1": "영세율: 소비지국 과세원칙 실현 / 면세: 부가가치세의 역진성 완화",
-      "2": "영세율: 일정한 거래에 0% 세율을 적용 / 면세: 일정한 거래에 대한 부가가치세 납세의무 면제",
-      "3": "영세율: 부가가치세 매입세액 공제 및 환급 가능 / 면세: 부가가치세 매입세액 불공제 및 환급 불가",
-      "4": "영세율: 재화의 수출이 대표적이다. / 면세: 면세 포기는 불가능하다."
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4"
     },
     "answer": 4,
     "explanation": "일정한 면세대상 재화, 용역(영세율 적용대상이 되는 재화ㆍ용역, 주택 및 부수토지 임대용역, 인적용역 등)에 대하여 면세를 포기할 수 있다."
