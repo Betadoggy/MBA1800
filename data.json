@@ -24252,7 +24252,7 @@
         "question": "최종제품 A의 자재명세서(BOM)는 아래의 그림과 같다. A를 100단위 생산하는데 소요되는 부품 E의 양은?",
         "box_content": null,
         "table_content": null,
-        "image_url": "https://i.imgur.com/example_1355.jpg",
+        "image_url": "https://i.ibb.co/VczBpWRN/01.jpg",
         "has_image": true,
         "options": {
             "1": "100단위",
@@ -24270,7 +24270,7 @@
         "question": "최종제품 V의 자재명세서(BOM)가 아래의 그림과 같은 경우, 제품 V를 100개 생산하는데 소요되는 부품 Z의 소요량은?",
         "box_content": null,
         "table_content": null,
-        "image_url": "https://i.imgur.com/example_1356.jpg",
+        "image_url": "https://i.ibb.co/QjmqtbNM/02.jpg",
         "has_image": true,
         "options": {
             "1": "300",
@@ -35291,7 +35291,7 @@
     "category": "전산회계1급",
     "question": "㈜수암골의 재무상태가 다음과 같다고 가정할 때, 기말자본은 얼마인가?",
     "box_content": null,
-    "table_content": "| 기초 자산 | 기초 부채 | 기말 부채 | 기말 자본 | 당기 중 추가출자 | 이익 배당액 | 총수익 | 총비용 |\n|---|---|---|---|---|---|---|---|\n| 900,000원 | 500,000원 | 750,000원 | ( ) | 100,000원 | 50,000원 | 1,100,000원 | 900,000원 |",
+    "table_content": "<table class='w-full border-collapse border border-slate-300 text-center text-xs'><thead class='bg-slate-50'><tr><th class='border border-slate-300 p-2 font-semibold text-slate-600'>기초 자산</th><th class='border border-slate-300 p-2 font-semibold text-slate-600'>기초 부채</th><th class='border border-slate-300 p-2 font-semibold text-slate-600'>기말 부채</th><th class='border border-slate-300 p-2 font-semibold text-slate-600'>기말 자본</th><th class='border border-slate-300 p-2 font-semibold text-slate-600'>당기 중 추가출자</th><th class='border border-slate-300 p-2 font-semibold text-slate-600'>이익 배당액</th><th class='border border-slate-300 p-2 font-semibold text-slate-600'>총수익</th><th class='border border-slate-300 p-2 font-semibold text-slate-600'>총비용</th></tr></thead><tbody><tr><td class='border border-slate-300 p-2 text-slate-700'>900,000원</td><td class='border border-slate-300 p-2 text-slate-700'>500,000원</td><td class='border border-slate-300 p-2 text-slate-700'>750,000원</td><td class='border border-slate-300 p-2 text-slate-700'>( )</td><td class='border border-slate-300 p-2 text-slate-700'>100,000원</td><td class='border border-slate-300 p-2 text-slate-700'>50,000원</td><td class='border border-slate-300 p-2 text-slate-700'>1,100,000원</td><td class='border border-slate-300 p-2 text-slate-700'>900,000원</td></tr></tbody></table>",
     "image_url": null,
     "has_image": false,
     "options": {
