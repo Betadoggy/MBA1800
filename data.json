@@ -22729,8 +22729,7 @@
             "1": "시장실패",
             "2": "인지부조화",
             "3": "집단사고",
-            "4": "채찍효과",
-            "5": "채찍효과"
+            "4": "채찍효과"
         },
         "answer": 4,
         "explanation": "공급사슬의 상류로 올라갈수록 수요의 변동폭이 증폭되어 나타나는 현상을 채찍효과(bullwhip effect)라고 한다."
@@ -22747,8 +22746,7 @@
             "1": "품질기능전개(quality function deployment)",
             "2": "가치공학(value engineering)",
             "3": "동시공학(concurrent engineering)",
-            "4": "모듈러 설계(modular design)",
-            "5": "모듈러 설계(modular design)"
+            "4": "모듈러 설계(modular design)"
         },
         "answer": 1,
         "explanation": "② 가치공학(value engineering): 고객에 의해 정의된 모든 기능적 요구사항들을 충족시키는 동시에 원가절감과 보다 나은 제품의 성능을 이끌어 내는 것\n③ 동시공학(concurrent engineering): 제품개발과 관련된 여러 분야의 엔지니어들이 한곳에 모여 고객기대에 부합하는 제품과 프로세스를 설계하도록 하는 것\n④ 모듈러 설계(modular design): 제품을 다양하면서도 생산원가를 낮추기 위해 제품을 이루는 구성요소를 표준화시키는 방법"
